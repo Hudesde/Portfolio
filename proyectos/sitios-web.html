@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0F2340">
+<meta name="description" content="Sitios web para negocios locales de Oaxaca hechos por Jose Ramon Aragon Toledo: Ferro Fortis (catálogo y cotizador por WhatsApp) y La Mixtequita (menú y carrito).">
+<title>Sitios web para negocios locales | Jose Ramon Aragon Toledo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261007">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav id="nav">
+  <a href="../index.html" class="nav-logo">JRAT</a>
+  <div class="nav-right">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html" data-i18n="nav.home">Inicio</a></li>
+      <li><a href="../index.html#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+      <li><a href="../index.html#publicaciones" data-i18n="nav.publications">Publicaciones</a></li>
+      <li><a href="../index.html#contacto" data-i18n="nav.contact">Contacto</a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Language / Idioma">
+      <button class="lang-btn" data-lang="es" aria-label="Español">ES</button>
+      <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menú" data-i18n-attr="aria-label:nav.menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══ HEADER ═══ -->
+<header class="page-hero" style="background:linear-gradient(135deg,#431407 0%,#9a3412 55%,#ea580c 100%);view-transition-name:vt-web">
+  <div class="container">
+    <div class="crumbs"><a href="../index.html" data-i18n="crumb.home">Inicio</a><span>/</span><a href="../index.html#proyectos" data-i18n="crumb.projects">Proyectos</a><span>/</span><span data-i18n="s.crumb">Sitios web</span></div>
+    <span class="page-tag t-blue" data-i18n="s.tag"><i class="ic ic-globe"></i> Diseño web · Prototipos publicados</span>
+    <h1 data-i18n="s.h1">Sitios web para negocios locales</h1>
+    <p class="page-lead" data-i18n="s.lead">Dos prototipos que diseñé y publiqué para negocios de Oaxaca: un catálogo con cotizador por WhatsApp y una nevería con carrito de pedido.</p>
+    <div class="page-meta">
+      <span class="chip" data-i18n="s.c1"><i class="ic ic-calendar"></i> Dic 2026</span>
+      <span class="chip" data-i18n="s.c2"><i class="ic ic-briefcase"></i> Diseño y desarrollo</span>
+    </div>
+  </div>
+</header>
+
+<!-- ═══ CONTENT ═══ -->
+<main class="detail">
+  <div class="detail-grid">
+    <div class="detail-main">
+
+      <div class="block">
+        <h2 class="block-title"><i class="ic ic-globe"></i> Ferro Fortis</h2>
+        <div class="prose">
+          <p data-i18n="s.ff.p">Sitio para un taller de mobiliario y cocinas en acero inoxidable a medida. El visitante recorre el catálogo, describe lo que necesita en el cotizador y el sitio arma el mensaje para enviarlo por WhatsApp.</p>
+        </div>
+        <ul class="checklist" style="margin-top:1rem">
+          <li data-i18n="s.ff.l1">Catálogo de equipos con ventana de detalle por producto.</li>
+          <li data-i18n="s.ff.l2">Cotizador con validación y vista previa del mensaje de WhatsApp.</li>
+          <li data-i18n="s.ff.l3">Menú adaptable, navegación con teclado y respeto a «reducir movimiento».</li>
+        </ul>
+        <div class="proj-links" style="margin-top:1.25rem">
+          <a href="https://hudesde.github.io/FerroFortis/" target="_blank" rel="noopener" class="pl pl-p"><i class="ic ic-globe"></i> Ferro Fortis ↗</a>
+          <a href="https://github.com/Hudesde/FerroFortis" target="_blank" rel="noopener" class="pl pl-g">GitHub</a>
+        </div>
+      </div>
+
+      <div class="block">
+        <h2 class="block-title"><i class="ic ic-globe"></i> La Mixtequita</h2>
+        <div class="prose">
+          <p data-i18n="s.lm.p">Prototipo navegable de una nevería artesanal de Huajuapan de León. Se elige sabor y tamaño, se arma el pedido y se llega hasta la confirmación, con el pago simulado.</p>
+        </div>
+        <ul class="checklist" style="margin-top:1rem">
+          <li data-i18n="s.lm.l1">Menú por sabor y tamaño, con fotos por presentación.</li>
+          <li data-i18n="s.lm.l2">Carrito que se conserva entre vistas y recargas (localStorage).</li>
+          <li data-i18n="s.lm.l3">Formulario de contacto validado; hecho en JavaScript, sin dependencias.</li>
+        </ul>
+        <div class="proj-links" style="margin-top:1.25rem">
+          <a href="https://hudesde.github.io/LaMixtequita/" target="_blank" rel="noopener" class="pl pl-p"><i class="ic ic-globe"></i> La Mixtequita ↗</a>
+          <a href="https://github.com/Hudesde/LaMixtequita" target="_blank" rel="noopener" class="pl pl-g">GitHub</a>
+        </div>
+      </div>
+
+      <div class="block">
+        <h2 class="block-title" data-i18n="s.gal.title"><i class="ic ic-monitor"></i> Capturas</h2>
+        <div class="car" data-carousel>
+          <div class="carousel">
+            <div class="car-track" tabindex="0" aria-label="Capturas de los sitios" data-i18n-attr="aria-label:s.gal">
+              <figure class="car-slide">
+                <img src="../assets/img/sitios/ferrofortis.webp" alt="Portada del sitio de Ferro Fortis" data-i18n-attr="alt:s.g1.alt">
+                <figcaption data-i18n="s.g1">Ferro Fortis: portada.</figcaption>
+              </figure>
+              <figure class="car-slide">
+                <img src="../assets/img/sitios/ferrofortis-cotizador.webp" alt="Cotizador de Ferro Fortis" data-i18n-attr="alt:s.g2.alt">
+                <figcaption data-i18n="s.g2">Ferro Fortis: cotizador con vista previa del mensaje.</figcaption>
+              </figure>
+              <figure class="car-slide">
+                <img src="../assets/img/sitios/lamixtequita.webp" alt="Portada del sitio de La Mixtequita" data-i18n-attr="alt:s.g3.alt">
+                <figcaption data-i18n="s.g3">La Mixtequita: portada con carrusel de productos.</figcaption>
+              </figure>
+              <figure class="car-slide">
+                <img src="../assets/img/sitios/lamixtequita-menu.webp" alt="Menú de sabores y tamaños de La Mixtequita" data-i18n-attr="alt:s.g4.alt">
+                <figcaption data-i18n="s.g4">La Mixtequita: elección de sabor y tamaño.</figcaption>
+              </figure>
+            </div>
+            <button type="button" class="car-btn car-prev" aria-label="Foto anterior" data-i18n-attr="aria-label:car.prev"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+            <button type="button" class="car-btn car-next" aria-label="Foto siguiente" data-i18n-attr="aria-label:car.next"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+            <span class="car-count" aria-hidden="true"></span>
+          </div>
+          <div class="car-dots"></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h2 class="block-title" data-i18n="s.stack.title"><i class="ic ic-wrench"></i> Tecnologías</h2>
+        <div class="tags">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Tailwind CSS</span><span class="tag">WhatsApp</span><span class="tag">GitHub Pages</span>
+        </div>
+      </div>
+
+    </div>
+
+    <aside class="aside">
+      <div class="info-card">
+        <h2 data-i18n="info.title">Ficha</h2>
+        <dl class="facts">
+          <div><dt data-i18n="s.f1.k">Tipo</dt><dd data-i18n="s.f1.v">Prototipos navegables</dd></div>
+          <div><dt data-i18n="s.f2.k">Rol</dt><dd data-i18n="s.f2.v">Diseño y desarrollo</dd></div>
+          <div><dt data-i18n="s.f3.k">Periodo</dt><dd data-i18n="s.f3.v">Diciembre 2026</dd></div>
+          <div><dt data-i18n="s.f4.k">Publicación</dt><dd data-i18n="s.f4.v">GitHub Pages</dd></div>
+        </dl>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <p data-i18n="footer.by">Diseñado por <strong>Jose Ramon Aragon Toledo</strong> · <a href="https://github.com/Hudesde" target="_blank" rel="noopener" style="color:rgba(255,255,255,.65);text-decoration:underline">github.com/Hudesde</a></p>
+  <p style="margin-top:.4rem;font-size:.78rem;opacity:.5" data-i18n="footer.loc">Oaxaca, México · 2026</p>
+</footer>
+
+<script>
+window.PAGE_I18N = {
+  en: {
+    "meta.title": `Websites for Local Businesses | Jose Ramon Aragon Toledo`,
+    "meta.desc": `Websites for local businesses in Oaxaca, built by Jose Ramon Aragon Toledo: Ferro Fortis (catalog and WhatsApp quote builder) and La Mixtequita (menu and cart).`,
+    "s.crumb": `Websites`,
+    "s.tag": `<i class="ic ic-globe"></i> Web design · Published prototypes`,
+    "s.h1": `Websites for Local Businesses`,
+    "s.lead": `Two prototypes I designed and published for businesses in Oaxaca: a catalog with a WhatsApp quote builder, and an ice cream shop with an order cart.`,
+    "s.c1": `<i class="ic ic-calendar"></i> Dec 2026`,
+    "s.c2": `<i class="ic ic-briefcase"></i> Design and development`,
+    "s.ff.p": `A site for a workshop that makes custom stainless-steel furniture and kitchens. Visitors browse the catalog, describe what they need in the quote builder, and the site writes the message to send over WhatsApp.`,
+    "s.ff.l1": `Equipment catalog with a detail window for each product.`,
+    "s.ff.l2": `Quote builder with validation and a preview of the WhatsApp message.`,
+    "s.ff.l3": `Responsive menu, keyboard navigation and reduced-motion support.`,
+    "s.lm.p": `A clickable prototype for an artisanal ice cream shop in Huajuapan de León. Customers pick a flavor and size, build their order and go through to confirmation, with a simulated payment.`,
+    "s.lm.l1": `Menu by flavor and size, with photos for each presentation.`,
+    "s.lm.l2": `Cart that persists across views and reloads (localStorage).`,
+    "s.lm.l3": `Validated contact form; built in JavaScript with no dependencies.`,
+    "s.gal.title": `<i class="ic ic-monitor"></i> Screenshots`,
+    "s.gal": `Website screenshots`,
+    "s.g1": `Ferro Fortis: home page.`,
+    "s.g1.alt": `Ferro Fortis home page`,
+    "s.g2": `Ferro Fortis: quote builder with message preview.`,
+    "s.g2.alt": `Ferro Fortis quote builder`,
+    "s.g3": `La Mixtequita: home page with product carousel.`,
+    "s.g3.alt": `La Mixtequita home page`,
+    "s.g4": `La Mixtequita: choosing a flavor and size.`,
+    "s.g4.alt": `La Mixtequita flavor and size menu`,
+    "s.stack.title": `<i class="ic ic-wrench"></i> Technologies`,
+    "s.f1.k": `Type`,
+    "s.f1.v": `Clickable prototypes`,
+    "s.f2.k": `Role`,
+    "s.f2.v": `Design and development`,
+    "s.f3.k": `Period`,
+    "s.f3.v": `December 2026`,
+    "s.f4.k": `Hosting`,
+    "s.f4.v": `GitHub Pages`,
+  },
+};
+</script>
+<script src="../assets/js/site.js?v=20261007"></script>
+</body>
+</html>
